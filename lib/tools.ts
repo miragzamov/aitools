@@ -112,6 +112,14 @@ const tools: Tool[] = [
   },
   // --- PRODUCTIVITY & AUDIO ---
   {
+    name: "Orkas",
+    description:
+      "A local-first AI workspace for macOS and Windows. Its Commander coordinates specialist agents using project files to produce outputs such as reports and editable slides.",
+    url: "https://orkas.ai/?source=gh_miragaitools",
+    category: "Productivity",
+    price: "Freemium",
+  },
+  {
     name: "Notion AI",
     description: "Integrated workspace tool for summarizing notes, drafting docs, and organizing data.",
     url: "https://www.notion.so/product/ai",
