@@ -44,6 +44,14 @@ const tools: Tool[] = [
     category: "Search & Research",
     price: "Freemium",
   },
+  {
+    name: "Health Vietnam",
+    description:
+      "Free browser-private clinical platform and zero-auth remote MCP server offering 60 clinical calculators, 52 health quizzes across 28 specialties, 5 installable agent skills, and a directory of 134,700+ Vietnam medical facilities (educational reference only, Zero-PHI).",
+    url: "https://healthvietnam.com/",
+    category: "Search & Research",
+    price: "Free",
+  },
 
   // --- IMAGES & VIDEO ---
   {
